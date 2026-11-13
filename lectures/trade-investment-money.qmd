@@ -434,7 +434,14 @@ ggplot(data = subset(us.trade.gdp, name == "Exports" | name == "Imports"), aes(x
 
 
 
+:::{.notes}
+Notes
 
+- Trade has become more important over time. 
+
+- The US trades more, and it's a larger proportion of GDP than it was between 1789 and 1950. But it really accelerates in the 1970s as the recovery nears comletion in Europe and Asia.
+
+:::
 
 
 
@@ -471,6 +478,7 @@ Notes
 - Adam Smith and David Ricardo came along and talked about the benefits of specialization and free markets.
 - We see greater moves towards free trade throughout the 1800s, mostly as a response to British leadership and technological change
 - Ideas gain steam in 20th century through Woodrow Wilson's 14 Points
+- Enrshrined in the post-war order in the GATT, IMF, and World Bank.
 
 :::
 
@@ -495,7 +503,15 @@ Less tangible
 - Information, education, etc.
 
 
+:::{.notes}
+Notes
 
+- It's not always a choice between making something yourself and trade.
+- We often lack the skills and/or resources to make things ourselves.
+- And trade can create jobs if we're making things for people in other countries. Overseas markets can vastly increase the size of the customer pool. Without those markets, specialization and expansion might not make sense.
+- Trade can also be a source of soft power if you're exporting things that other people really like/care about. Music like rock, hip hop, etc., were incredibly popular abroad and came to represent popular aspects of American culture. 
+
+:::
 
 
 
@@ -527,6 +543,15 @@ But how?
 - Market access (think bargaining)
 
 
+:::{.notes}
+Notes
+
+- We've discussed some of this before.
+- Trade is typically between private actors, but government control over trade policy can be an incredibly important tool in shaping foreign policy outcomes.
+- Governments can do this in a few different ways.
+
+:::
+
 
 
 
@@ -540,7 +565,18 @@ But how?
 
 - Revenues can be used for various projects
 
+:::{.notes}
+Notes
 
+- Governments can set tariffs as a means of generating revenue.
+- Until 1913 when the 16th amendment was ratified, the US primarily used the tariff as a source of revenue.
+
+  - Policymakers floated the idea of a tax on income after the War of 1812
+  - Revenue Act of 1861 raised taxes on incomes to help pay for the Civil War
+  
+- Nullification Crisis was rooted in what constituted a "fair" tariff rate. South opposed tariffs arguing they were impacted negatively and that they were punitive. 
+
+:::
 
 
 
@@ -615,7 +651,15 @@ ggplot(data = tariff.revenue, aes(x = date, y = price, fill = symbol)) +
 
 ```
 
+:::{.notes}
+Notes
 
+- Despite rhetoric from President Trump, revenues from tariffs don't match the revenues from the income tax. 
+
+- Tariffs are also paid by domestic consumers—they're a tax on consumption. Often these goods are produced overseas and are cheaper than domestically-produced goods, so they tend to hurt lower income Americans more. 
+
+
+:::
 
 
 
@@ -973,7 +1017,15 @@ ggplot(data = subset(growth.comparison, name == "Deficit"), aes(x = year, y = va
 
 
 
+:::{.notes}
 
+Notes
+
+- Trade surplus is when countries export more than they import
+- Trade deficit is when imports exceed exports
+- Trade deficit does not mean the economy is shrinking. We run a deficit with our grocery store all the time. 
+
+:::
 
 
 
@@ -998,11 +1050,44 @@ $$GDP_{it} = Consumption_{it} + Investment_{it} + Government_{it} + (Exports_{it
   
 :::
 
+:::{.notes}
+Notes
+
+- This equation shows that GDP is driven by other things beyond trade
+- Expenditure approach (aka spending approach)
+  - Consumption: Private consumer spending. Groceries, haircuts, movies, dinner out, etc.
+  - Government spending: Basically all the spending and investment the government does.
+  - Investment: Private investment by individuals or businesses. A business might buy new equipment or machinery. 
+
+:::
 
 
 
+## {.blank-slide}
 
 
+```{r gdp-components}
+
+gdp.data <- tibble::tribble(
+  ~var,                 ~value,
+  "Consumption",        22312.825,
+  "Investment",         6141.723,
+  "Government Spending", 772.578,
+  "Net Exports",        -1217.090
+)
+
+
+ggplot(gdp.data) +
+  geom_bar(aes(x = var, y = value, fill = after_stat(y>0)), stat = "identity",
+           show.legend = FALSE) +
+  geom_hline(yintercept = 0, linewidth = 1) +
+  theme_flynn(base_size = 11, base_family = "oswald") +
+  labs(x = "Category",
+       y = "Value (in billions)",
+       title = "US Gross Domestic Product by Component",
+       caption = "Data obtained from: https://fred.stlouisfed.org/tags/series?t=contributions%3Bgdp")
+
+```
 
 
 
@@ -1204,110 +1289,10 @@ ggplot(data = farm.subsidies, aes(x = date, y = price)) +
 
 
 
-## Trade as a Policy Instrument
-
-More recent example: Manufacturing
-
-- Some industries are politically powerful for reasons apart from economic salience
-
-- Manufacturing sector has a lot of influence
-
-- Heavily tied into American image of production and the importance of making things
-
-- Early Trump economic policies focused on "reviving" US manufacturing, but was it even in need of resuscitation?
 
 
 
 
-
-
-
-
-
-
-## {.blank-slide}
-
-```{r manufacturing index}
-#| out-width: 80%
-#| fig-align: center
-
-## CPI to adjust wage data
-cpi <- get_fred("CPILFESL",
-              from = "1960-01-01")
-
-## Manufacturing employment 
-man.emp <- get_fred("MANEMP",
-                         from = "1960-01-01")
-  
-## Manufacturing wages data
-man.wage <- get_fred("CES3000000008",
-                         from = "1960-01-01")
-
-
-man.wage <- man.wage %>% 
-  left_join(cpi, by = c("date")) %>% 
-  mutate(cpi = price.y / price.y[date=="2019-01-01"],
-    price = price.x/cpi) %>% 
-  select(-c(symbol.y)) %>% 
-  rename("symbol" = "symbol.x")
-
-## Manufacturing Production Index
-man.index <- get_fred("IPMAN",
-                         from = "1960-01-01")
-
-
-ggplot(data = man.index) +
-  geom_line(aes(x = date, y = price), size = 1) +
-  theme_flynn(base_size = 11, base_family = "oswald") +
-  scale_x_date(breaks = "5 years") +
-  labs(x = "Date",
-       y = "Index (2012 = 100)",
-       title = "US Manufacturing Production Index, 1972-2026",
-       subtitle = "Overlall manufacturing production has generally risen over time",
-       caption = "Data obtained from FRED data series IPMAN")
-
-
-```
-
-
-
-
-
-
-## {.blank-slide}
-
-```{r manufacturing employment and wages}
-#| out-width: 80%
-#| fig-align: center
-
-man.com <- bind_rows(man.emp, man.wage) %>% 
-  group_by(symbol) %>% 
-  mutate(index = (price / price[date == "2012-01-01"]) * 100,
-         symbol = ifelse(is.na(symbol), "CES3000000008", symbol),
-         group = factor(symbol, levels = c("MANEMP", "CES3000000008"), labels = c("Employment", "Wages")))
-
-ggplot(man.com, aes(x = date, y = index, color = group)) +
-  geom_line(size = 2, alpha = 0.8) +
-  geom_vline(xintercept = as.Date("2018-03-01"), linetype = "dotted") +
-  annotate("text", x = as.Date("2008-01-01"), y = 130, size = 3, label = "Trump announces tariffs\non steel and aluminum\nMarch 2, 2018", hjust = 0) +
-  theme_flynn(base_size = 11, base_family = "oswald") +
-  scale_x_date() +
-  scale_color_brewer(palette = "Set1") +
-  labs(x = "Date",
-       y = "Index (2012 = 100)",
-       color = "Index",
-       title = "Index of manufacturing wages and employment, 1960-2026",
-       subtitle = "Consider the case and effect of these changes in the broader historical context",
-       caption = "Data obtained from FRED data series MANEMP and CES3000000008.\nWage data adjusted for inflation.")
-
-```
-
-:::{.notes}
-Notes
-
-There's really no evidence that Trump's tariffs altered the employment or wage levels/growth that we see here.
-
-:::
 
 
 
