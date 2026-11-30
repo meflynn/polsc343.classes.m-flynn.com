@@ -533,17 +533,17 @@ This exam will cover material on the actors and institutions material from weeks
 
 ## `r advdate(mon, 16)`: Crisis Simulation Week 2
 
-### Monday, December 8
+### Monday, December 7
 
 - Submit revised recommendations to the president
 - Engage in further question and answer as needed
 
-### Wednesday, December 10
+### Wednesday, December 9
 
 - President issues directive
 - Agency leaders can ask clarifying questions regarding implementation
 
-### Friday, December 12
+### Friday, December 11
 
 - Reflection Day
 - Complete reflection memo
