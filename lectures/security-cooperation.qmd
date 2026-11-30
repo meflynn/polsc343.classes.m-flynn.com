@@ -137,25 +137,12 @@ States may not agree on everything, but they often have shared interests
   - Sharing intelligence information
 
 
+:::{.notes}
+Notes
 
-
-
-
-
-## What is security cooperation?
-
-States may not agree on everything, but they often have shared interests
-
-- Security cooperation involves states working together to promote their individual and joint security interests
-
-- This can involve different sorts of activities:
-
-  - Forming a military alliance
-  - Hosting foreign military deployments
-  - Military and economic aid
-  - Military training and exercises
-  - Professional military education
-  - Sharing intelligence information
+- Countries cooperate in every policy arena.
+- This is a bit contrary to Realist thinking about the world insofar as states often open up to each other in some of their more vulnerable policy areas.
+:::
 
 
 
@@ -179,6 +166,13 @@ What are military alliances?
 
 ]
 
+
+:::{.notes}
+Notes
+
+- "Ally" is a term that gets thrown around a lot, but not every state is a treaty ally, which has a more specific meaning.
+- Congress also created legislation deeming certain states as "Major Non-Nato Allies" which adds to the confusion. They're not treaty allies, but this is a legislative/legal classification.
+:::
 
 
 ## Military Alliances
@@ -244,6 +238,8 @@ ggplot(data = combined, aes(x = year, y = allies)) +
 Notes
 
 - US really stuck to the no entangling relations thing for a long time
+- World War II sees the first real surge in alliance commitments.
+- Note that the US also begins to shed some of those alliance commitments after the war, reducing them by 50%, but then stops.
 
 :::
 
@@ -329,7 +325,13 @@ Different types:
   
 - Marine Embassy Guards/Marine Security Guard
 
+:::{.notes}
+Notes
 
+- Most military deployments don't look like what we typically think of when we think of combat deployments.
+- Most look like peacetime deployments to allied countries, or training missions to another country.
+
+:::
 
 
 
@@ -394,7 +396,13 @@ ggplot(data = troop.data.combined |> dplyr::filter(year>=1953)) +
 ```
 
 
+:::{.notes}
+Notes
 
+- What trends do you see in deployments?
+- Where are the surges? 
+- What share are typically overseas vs stateside?
+:::
 
 
 
@@ -420,7 +428,7 @@ troopdata <- troopdata::get_troopdata() |>
 
 
 treeplot.data <- troopdata %>% 
-  filter(year %in% c(2000, 2005, 2010, 2015) & !is.na(troops_ad) & !is.na(region)) |>  
+  filter(year %in% c(2000, 2010, 2015, 2025) & !is.na(troops_ad) & !is.na(region)) |>  
   mutate(countryname = countrycode::countrycode(ccode, "cown", "country.name"),
          countryname = ifelse(iso3c == "PRI", "Puerto Rico", countryname))
 
@@ -478,6 +486,8 @@ Notes
 
 - Exercises allow personnel to build social networks and contacts that transcend their individual militaries. 
 
+- Military ideas, tactics, strategies, etc., can diffuse through social connections and informal mechanisms. 
+
 :::
 
 
@@ -490,6 +500,8 @@ Notes
 
 :::{.notes}
 Notes
+
+- Security cooperation can also let states influence or control the scope of conflict in other countries. 
 
 - US-made HIMARS can fire rockets that can range anywhere from approximately 30 miles to 300+ miles. Depends on the munitions used.
 
@@ -566,6 +578,9 @@ Notes
 - Realist thinking often talked about alliances in the context of balance of power
 - States ally with one another to check another, bigger country.
 - It's about the aggregation of capabilities
+- We can also see bandwagoning.
+- But Realism isn't great at explaining why/when we should see bandwagoning vs balancing. 
+- Other factors matter for this beyond power/capabilities.
 
 :::
 
@@ -724,7 +739,7 @@ Notes
 - When we talk about meeting commitments we're talking about individual countries increasing their own defense budgets, and perhaps dedicating spending to particular categories of defense, like R&D, manpower, equipment, etc.
   - 2014 Wales Summit called for members to spend 2% of their GDP on defense, and 20% of their budgets on major equipment and R&D.
   - Also calls for allies not meeting this threshold to halt their decline and increase real expenditures as GDP grows.
-  - Sets longterm time frame for meeting these obligations.
+  - Sets long term time frame for meeting these obligations.
 - Countries do not pay the US for protection
 
 :::
@@ -817,6 +832,7 @@ Notes
 
 - The US also had influence because of its overwhelming power and the peripheral goals of the NATO alliance
 - Lord Hastings Lionel Ismay, first Secretary General of NATO, said the alliance's purpose was "to keep the Soviet Union out, the Americans in, and the Germans down."
+- Alliances can be as much about management of the allied coalition as they are about adversaries outside the alliance.
 
 :::
 
@@ -894,6 +910,13 @@ Security Effects
 - Some increased likelihood of conflict
 
 
+:::{.notes}
+Notes
+
+- Research shows that troop deployments and alliance relationships can have an impact on states' spending decisions, both military and other.
+- There's also some research to suggest that military deployments might create a moral hazzard, with some host states becoming more belligerent. 
+
+:::
 
 
 ## {.blank-slide}
@@ -907,7 +930,12 @@ Security Effects
 
 ![](../images/allies-networked.png)
 
+:::{.notes}
+Notes
 
+- Note that the effects of deployments and alliances don't exist in a vacuum. They also depend on spatial factors. The "neighborhood" that a host/allied state finds itself in.
+- Neighborhoods dominated by the US can have a reiinforcing effect with respect to security ties.
+:::
 
 
 
@@ -933,6 +961,7 @@ Notes
 
 - Military alliances serve broader goals---not just security goals
 - Issue linkage: The concept that the politics of some issue areas are tied to the politics of other issue areas. Vague definition, but the idea is that security affects economics, and economics affects security.
+- NATO is a good example: The alliance specifically talks about promoting democracy and free trade.
 
 :::
 
@@ -957,9 +986,9 @@ Notes
 
 Notes
 
-- Guns vs Butter framework is just the idea that, under budgetary constaints, policymakers face a tradeoff between spending on security and spending on domestic welfare programs.
- - The security-autonomy tradeoff comes into play here: States can increase security by allying with a major power, allowing them to shift budgetary resources to alternative policy goals. The price is they lose some foreign policy autonomy.
- - This tradeoff might not matter much if states don't have grand ambitions.
+- Guns vs Butter framework is just the idea that, under budgetary constraints, policymakers face a trade off between spending on security and spending on domestic welfare programs.
+- The security-autonomy trade off comes into play here: States can increase security by allying with a major power, allowing them to shift budgetary resources to alternative policy goals. The price is they lose some foreign policy autonomy.
+- This trade off might not matter much if states don't have grand ambitions.
 
 :::
 
@@ -1059,7 +1088,7 @@ ggplot() +
 Notes
 
 - Figure hows the gap in trade between US allies and non-allies in terms of global trade (includes exports and imports)
-- The gap starts to close in more recent years, but a lot of this is driven by China (see th eline that removes China to get a sense of its effect on the final line)
+- The gap starts to close in more recent years, but a lot of this is driven by China (see the line that removes China to get a sense of its effect on the final line)
 - The basic idea here is that having security provisions from a country like the Untied States can make other countries more desirable for trade and investment relationships. If investors know that these are stable countries, they're more likely to invest the time and money into setting up the infrastructure to trade and invest.
 - US alliance relationships are also often set up to protect commercial interests/activity.
 
@@ -1455,7 +1484,13 @@ ggplot(peru) +
 ```
 
 
+:::{.notes}
+Notes
 
+- Deployments often come with a lot of other stuff besides boots on the ground.
+- They often bring spending, supplies, jobs, etc.
+- The infusion of capital and goods can help to promote improved outcomes in economies, public health, etc.
+:::
 
 
 

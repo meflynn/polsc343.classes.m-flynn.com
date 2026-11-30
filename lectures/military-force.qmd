@@ -138,7 +138,7 @@ Notes:
 
 - Operation Overlord - The invasion of Normandy on D-Day in WWII.
 - Massive multilateral military operation that took months of planning. 
-- This is a highly salient, but highly unusual example of military force embedded within an already enormous military operation. 
+- This is a highly salient, but highly unusual example of military force embedded within an already enormous military operation. Think of the "Barnes and Noble" rule.
 
 :::
 
@@ -154,7 +154,7 @@ Notes:
 Notes:
 
 - US Navy and Marines conduct an operation to retake a ship from pirates in the Gulf of Aden
-- This is not Captain Philips, but similar.
+- This is not Captain Phillips, but similar.
 - Smaller operation, limited goals
 :::
 
@@ -176,7 +176,7 @@ Notes:
 - USS Porter launches cruise missiles into Syria in response to reports that Syrian government used chemical weapons against civilians.
 - Smaller operation, more limited goals.
 - Intent is to signal more than achieve general military goals.
-- We'll talk more about this point later
+- We'll talk more about this point later.
 
 :::
 
@@ -202,7 +202,7 @@ Notes:
 
 - Militarized interstate disputes (MID) represents a way to conceptualize a broad range of cases where force is used
 - Not all of these are purposeful policy actions
-- Many represent impulsive acts on the part of agents in the field
+- Some represent impulsive acts on the part of agents in the field
 
 :::
 
@@ -255,6 +255,7 @@ ggplot(data = subset(mid.time, name == "usmidcount"), aes(x = year, y = value)) 
 Notes
 
 - What are the patterns here?
+- Note that a MID for the US can have a score of 1, which signifies no militarized actions taken. This is because we need at least two countries to make a MID, and one country may threaten force or use force, but the other country doesn't necessarily need to respond. 
 
 :::
 
@@ -293,6 +294,7 @@ Notes
 
 - Broken down by type
 - Notice that green and yellow are the most common categories
+- Most MIDs consistent of lower level threats or displays of force.
 
 :::
 
@@ -332,6 +334,7 @@ Notes
 
 - US MIDs relative to all mids in a given year
 - US Accounts for a fairly high proportion of total MIDs in any given year.
+- Consider that the US is one country among 150--200 (roughly) over the post WWII period. This means that this single country (half a percent of the countries in the world or 5% of the world's population) is involved in upwards of 10% of all MIDs in a given year. 
 
 :::
 
@@ -382,7 +385,7 @@ Notes:
 - Notice that most conflicts are *very* short. 
 - Mean is less than 6 months,
 - Median is only 0.04 years---only about 14 days. 
-- Side point---this is why stats is handy. Average isn't always the best indicator to use.
+- Side point---this is why a basic understanding of statistics is handy. Average isn't always the best indicator to use. A few *very* long cases drag up the mean.
 
 :::
 
@@ -464,7 +467,14 @@ Two broad categories:
 - Domestic factors
 
 
+:::{.notes}
+Notes
 
+- If we want to start thinking about the use of force more systematically we can break the causes down into two broad areas. Within these areas we can also look to a range of different factors. 
+
+- The basic idea is that some causes and constraints operate at the domestic level, others operate at the international level. We'll look at both.
+
+:::
 
 
 
@@ -485,9 +495,11 @@ International factors
   
 :::{.notes}
 
+Notes
+
 - Specific details vary, but we can distill motivations down into some broad groupings
-- Security interests would be things like destroying a rival's capacity to launch an attack on the US, or thwarting an actual planned attack.
-- Economist interests can include access to new markets, or access to natural resources
+- Security interests would be things like destroying a rival's capacity to launch an attack on the US, or thwarting an actual planned attack. 
+- Economic interests can include protecting access to new markets, or protecting access to natural resources.
 :::
   
   
@@ -519,6 +531,8 @@ kable(fordham,
 Notes:
 - Fordham (2008) analyzes cases where the US intervenes in international and internal/civil conflicts
 - Talk about coefficients
+- The lack of a significant coefficient on the trade variable may be misleading. 
+- As we see on the following slide, commercial interests tend to shape alliance relationships and security priorities, which in term shape intervention.
 :::
 
 
@@ -583,6 +597,8 @@ ggplot(df, aes(x = lnexports1)) +
 Notes
 
 - Short run effect of trade on alliance formation
+- The US allies with states that it trades more with. 
+- These effects can compound over time, too.
 
 :::
 
@@ -608,8 +624,9 @@ Resolve
 Notes
 
 - Resolve is often something that politicians talk a lot about
+- Often leaders want to show other leaders that they won't back down. They'll stick it out for the long haul if necessary.
 - Cases like Trump's cruise missile attacks on Syria are intended to demonstrate US resolve and signal the US' seriousness about a particular policy issue
-- Dr. Danielle Lupton has done work on this. She discusses the fact that things like cruise missile strikes are viewed as safe and effective means of signaling US intent and resolve, but the fact that they're low cost undermines their effectiveness. 
+- Dr. Danielle Lupton has done work on this. She discusses the fact that things like cruise missile strikes are viewed as safe and effective means of signaling US intent and resolve, but the fact that they're low cost undermines their effectiveness as signals of resolve. 
 
 :::
 
@@ -629,6 +646,7 @@ Notes
 Notes
 
 - Mike Pence famously walked up on to the parapet and said he wanted North Koreans to see the resolve on his face
+- Often leaders are not communicating with the people they claim to be communicating with. In this example Pence is likely sending a signal to US allies in the region, as well as his electoral base back home.
 - Lupton's research suggests this kind of thing makes for a good photo op, but does little to actually communicate resolve or effectively signal intent to an adversary, particularly when earlier statements and actions undermine these later efforts.
 - Lupton's research also shows that leaders who fail to live up to their hawkish rhetoric face consequences. She notes that this stuff might play well domestically, but have consequences internationally.
 
@@ -659,7 +677,8 @@ Notes
   - Do leaders use force to distract from domestic problems?
   - Are the parties different?
   - Does ideology shape incentives to use military force?
-
+- We'll look at these together.
+  
 :::
 
 
@@ -676,7 +695,13 @@ Diversionary Use of Force
 
 - Use of force triggers a "rally" effect, increases presidential approval/favorability ratings
 
+:::{.notes}
+Notes
 
+- The logic goes like this: Presidents know that armed conflict can tend to boost public opinion, so they instigate armed conflict to improve their public approval ratings when they're unpopular.
+
+- We should be skeptical that this is a more general phenomenon, though. 
+:::
 
 
 
@@ -732,14 +757,24 @@ ggplot(data = subset(approve, president == "W_Bush"), aes(x = date, y = netfav))
        caption = "Monthly mean approval score shown \n Data obtained from: http://www.presidency.ucsb.edu/data/popularity.php") 
 ```
 
+:::{.notes}
+Notes
 
+- But there are some problems with the basic diversionary logic.
+- Bush's approval spikes to historic levels after September 11
+- But this is an extremely rare occasion where the US is attacked and suffers significant casualties.
+- The invasion of Iraq in 2003, for example, sees months of effort to build public support and attempts to connect Iraq to the September 11 attacks. This is met with an incredibly tiny bump in presidential approval.
+- It's not easy to manipulate public opinion. 
+- And Bush's approval keeps falling, returning to pre-war levels within weeks. 
+
+:::
 
 
 
 
 ## {.blank-slide}
 
-```{r all approval}
+```{r all-approval}
 #| out-width: 75%
 #| fig-align: center
 
@@ -762,7 +797,12 @@ ggplot() +
 
 ```
 
+:::{.notes}
+Notes
 
+- Most presidents see declining approval once in office. 
+- This is very common and also hard to reverse. 
+:::
 
 
 ## {.blank-slide}
@@ -776,6 +816,8 @@ Notes:
 
 - It can be REALLY hard to escape damning domestic political events
 - Using military force typically doesn't create sustainable conditions that can help leaders distract from their problems.
+- The public can hold two ideas in their minds at once. These events can occupy headlines concurrently. 
+- This is even more acute in the age of social media when we're bombarded by highly charged partisan media that highlight policymakers' negatives.
 
 :::
 
@@ -801,9 +843,10 @@ But diversion may be more complicated
 :::{.notes}
 
 Notes
-- Diversion can be more complicated
+- Diversion can also be more complicated
 - Parties don't face the same incentives, and don't have the same cost-benefit calculus when looking at different policy options.
 - Democrats typically don't have the same limits as Republicans when it comes to inflationary macroeconomic policy. They can respond to growing unemployment with stimulus spending more easily. 
+- Diversionary conflict may be less about diverting attention and more about policy substitutability---Policymakers' political commitments and preferences discourage the use of some tools to address things like a bad economy, so they seek out other areas where they can work more freely.
 
 :::
   
@@ -849,7 +892,16 @@ Diversionary logic can help us here:
 
 
 
+:::{.notes}
+Notes
 
+- This applies largely to the Cold War period.
+- States tend to not want to poke the bear. When things are bad for the US other countries might not want to attack or provoke the US for fear that the bar for retalliation will be lower.
+- Communist regimes are more likely to antagonize the US than non-communist regimes.
+- Democratic presidents may be more likely to be antagonized than Republican presidents. 
+
+
+:::
 
 
 
@@ -892,7 +944,13 @@ Some key factors:
 
 - Is the military the appropriate instrument of power for the goal in question?
 
+:::{.notes}
+Notes
 
+- This is basic Clausewitz. Military force is the continuation of politics by other means.
+- Lots of other factors matter, aside from who has the biggest or the most guns.
+
+:::
 
 
 
@@ -917,13 +975,15 @@ Notes
 
 - Presidents are Constitutionally designated as commander-in-chief of US military, but the Constitution doesn't specify what their exact powers are.
 
-- Quasi- War with France was a limited naval war with France and French privateers who were attacking US shipping in the Caribbean.
+- Quasi-War with France was a limited naval war with France and French privateers who were attacking US shipping in the Caribbean.
 
 - In 1799 Congress authorized the Navy to inspect and seize US ships they suspected were bound or sailing to any French ports.
 
 - Supreme Court  case of Little v Barreme (1804) concerned the seizure of US ships sailing *from* French ports, not to. The Court upheld Congress' authority to delegate limited uses of military force to the president and ruled that the military could not exceed that authority, and that the seizure was outside the scope of Congressional authorization.
 
 - Later Supreme Court Cases ruled that the President has some limited autonomy and could use military force to protect. US individuals.
+
+- Ultimately Congress can still act in ways that constrain the broader use of force or expansion of conflict.
 
 :::
 
@@ -955,11 +1015,14 @@ Notes
 
 - Recent strikes by the US military against boats in the Caribbean and Pacific do not have a clear legal basis and Congressional leaders have not been briefed by the executive. 
 
-  - At least 57 people have been killed by such strikes in the fall of 2025. They are nominally focused on fighting narcotics trafficking. 
+  - At least 240 people have been killed by such strikes through the fall of 2026. They are nominally focused on fighting narcotics trafficking. 
   
   - Also violates international law (next slide) because even if they are traffickers there's no clear or obvious threat to the US.
   
+  - Rep. Thomas Massie classified these as extrajudicial killings in his impeachment resolutions against Defense Secretary Hegseth.
+  
   - [See BBC News article](https://www.bbc.com/news/articles/c0ex94eeljeo)
+  - [See PBS News article](https://www.pbs.org/newshour/world/u-s-military-says-5-were-killed-by-a-strike-on-an-alleged-drug-smuggling-boat-in-the-eastern-pacific)
 
 - SEC. 3. The President in every possible instance shall consult with
 Congress before introducing United States Armed Forces into hostilities or into situations where imminent involvement in hostilities is clearly indicated by the circumstances, and after every such introduction shall consult regularly with the Congress until United States Armed Forces are no longer engaged in hostilities or have been removed from such situations.
@@ -1003,7 +1066,6 @@ International Law
 Notes
 
 - Basically all of Chapter 7 of the UN treaty lays out the escalatory measures that the Security Council can take to maintain or restore international peace and security. This can include, if other measures fail or are deemed insufficient, the use of military force. 
-
 - Hague Conventions: Early efforts to place limits on the conduct of warfare. Focus on things like the rights of soldiers, wearing visible symbols, carrying arms openly, etc. Also covers rights of prisoners of war, use of POW labor, etc.
 
 - Four separate Geneva Convention agreements, dating to 1864, 1906, 1929, and 1949, plus three additional protocols (1977 and 2005) that lay out rules for the conduct of war.
@@ -1054,7 +1116,16 @@ Information from Department of Energy [Office of Scientific and Technical Inform
 ![A photo of "Ivy "Mike", the first thermonuclear (Hydrogen) bomb test. November 1, 1952. The test took place on Enewetak Atoll, a section of the US Marshall Islands.  ](https://www.osti.gov/opennet/manhattan-project-history/images/IvyMikeWhiteLarge1.jpg){width=1000 height=600}
 
 
+:::{.notes}
+Notes
 
+- Nuclear weapons are the most powerful military tools in history.
+- Their utility in achieving military goals is extremely limited.
+- Difficult to discriminate between legitimate military targets, civilians, infrastructure, etc. They wipe out everything.
+- The long-term consequences are significant. They can render farmland unusable for decades.
+- They're difficult to contain. The fallout can spread for hundreds of miles by wind, rain, and water flows. 
+
+:::
 
 
 
@@ -1073,7 +1144,13 @@ Domestic public support
 
 - Conflict reveals information over time, and may reveal faulty assumptions from war's beginning
 
+:::{.notes}
+Notes
 
+- General population usually turns against conflicts over time.
+- People often begin with rosy assumptions of what war will look like, and those often prove false in various ways.
+- Wars can also introduce consequences people don't (but sometimes should) anticipate. Like incredibly high fuel prices.
+:::
 
 
 
@@ -1097,7 +1174,12 @@ What will allies do?
 
 ![Reuters report from April 13, 2026 discussing NATO allies' refusal to lend naval forces to support Trump Administration's planned blockade of Iranian ports.](../images/nato-iran-blockade.jpg){width=500px height=600px}
 
+:::{.notes}
+Notes
 
+- Allies don't always have the same political considerations. A war popular with a US president's base might be deeply unpopular with the British PM's base.
+- Allies might be swayed by US power, but they still have to answer to their publics and their own political considerations. This means they might deny the US access to key ports, roads, air space, etc.
+:::
 
 
 ## {.blank-slide}
@@ -1117,7 +1199,13 @@ What will rivals do?
 
 - Rivals might also ramp up their efforts to counter US in other geographic/issue areas
 
+:::{.notes}
+Notes
 
+- The use of force is usually based on a series of plans and assumptions about what rivals will do.
+- Some of those outcomes are deemed more or less likely, but often policymakers also fail to anticipate the full range of outcomes.
+- Regarding the Iran War, European allies were wary of triggering a wave of terror attacks in their countries if they participated in the conflict or allowed the US to use its European bases.
+:::
 
 
 
@@ -1131,6 +1219,14 @@ What will rivals do?
 
 :::
 
+:::{.notes}
+Notes
+
+- The closer of Straits of Hormuz is something that international relations experts and military planners have been anticipating for decades.
+- Iran is smaller than the US, but it can leverage its control over the Straits to inflict outsized pain on the US and the global economy.
+- This can also lead to other countries pressuring the US to end the conflict. US allies may not be able to hold out as long as the US can for various reasons, whether those be political, economic, etc.
+
+:::
 
 ## Constraints on the Use of Force
 

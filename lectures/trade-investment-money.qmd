@@ -852,7 +852,13 @@ Notes
 
 - Provides bargaining power
 
+:::{.notes}
+Notes
 
+- Access to the US market is important
+- It's big 
+- Allowing some states access and denying it to others can bea big deal for smaller countries.
+:::
 
 
 ## {.blank-slide}
@@ -926,7 +932,14 @@ ggplot(gdp.2024, aes(x = reorder(country, GDP), y = GDPPC)) +
 
 
 
+:::{.notes}
+Notes
 
+- The US market is big.
+- GDP is a part of it, and the US has one of the biggest
+- But there are a lot of people, too.
+- Combine these factors and you get a large population that's relatively wealthy and can spend lots of money.
+:::
 
 
 
@@ -1024,6 +1037,8 @@ Notes
 - Trade surplus is when countries export more than they import
 - Trade deficit is when imports exceed exports
 - Trade deficit does not mean the economy is shrinking. We run a deficit with our grocery store all the time. 
+- When we think about the trade deficit we also need to think about the opportunity costs associated with trade vs alternative means of production. 
+- Buying lower cost goods that are produced abroad might free up resources that we can use for other things. 
 
 :::
 
@@ -1129,7 +1144,12 @@ Forms of Protectionism
   - Health and safety regulations: Creating different standards between importers and exporters
   
   
-  
+:::{.notes}
+Notes
+
+- States used to rely primarily on tariffs. Partly for revenue reasons.
+- Nowadays protectionist policies can be used more to shield domestic interest. This also means policymakers can use a wider range of policy tools for protection.
+:::
   
   
   
@@ -1251,6 +1271,14 @@ What is the benefit to foreign countries?
 - That's about $85.5 million more than world market—Nearly 0.7% of the Dominican Republic's GDP in 2023!
 
 :::
+
+:::{.notes}
+Notes
+
+- The US can use this quota to distribute benefits to certain states
+- Not every state gets an equally aportioned share. The US decides how to weight access.
+:::
+
 
 
 

@@ -91,6 +91,22 @@ showtext::showtext_opts(dpi = 400)
 
 
 
+## Historical Overview
+
+What are human rights?
+
+> Human rights are rights inherent to all human beings, regardless of race, sex, nationality, ethnicity, language, religion, or any other status. Human rights include the right to life and liberty, freedom from slavery and torture, freedom of opinion and expression, the right to work and education, and many more.  Everyone is entitled to these rights, without discrimination.
+
+
+:::{.notes}
+Notes
+
+- This is a good place to start, but the actual enumerated rights in the UNDHR are much more specific. 
+
+:::
+
+
+
 
 ## Historical Overview
 
@@ -125,6 +141,16 @@ Notes
 
   - [From Cornell Law Library](https://www.law.cornell.edu/wex/geneva_conventions_and_their_additional_protocols): "protects wounded and sick soldiers and medical personnel who are not taking an active part in hostility against a party. It ensures humane treatment without discrimination founded on race, color, sex, religion or faith, birth or wealth, etc.  To that end, the Convention prohibits torture, assaults upon personal dignity, and execution without judgment (Article 3). It also grants the right to proper medical treatment and care."
 
+Women's Suffrage Movement
+
+- Seneca Falls Convention in 1848. 
+- Women didn't gain the franchise in most Western democracies until the 19-teens or 1920s. 
+- World War I brought large numbers of women into the workforce and they were reluctant to give up that freedom once men returned from war. 
+- A lack of economic empowerment has been a long-standing roadblock for women around the world. Often women's access to bank accounts or credit have been blocked or conditional on marital status, or are technically the property of the spouse.
+- Many countries lack legal protections for women, or the legal system devalues women's testimony or legal standing.
+
+See [CFR page on legal barriers for women](https://www.cfr.org/legal-barriers/barriers/)
+
 :::
 
 
@@ -151,6 +177,32 @@ To right: Eleanor Roosevelt, Chair of the UN Human Rights Commission
 ![Eleanor Roosevelt](../images/eleanor-roosevelt.jpg){width=500px height=600px fig-align=center}
 :::
 ::::
+
+
+
+## Historical Overview
+
+
+::: {layout="[[1,1,1,1,1],[1,1,1,1]]" style="font-size: 0.5em; text-align: center;"}
+![Eleanor Roosevelt (United States)](../images/udhr-eleanor-roosevelt.jpg){height="220"}
+
+![Peng-chun Chang (China)](../images/udhr-peng-chun.jpg){height="220"}
+
+![Charles Malik (Lebanon)](../images/udhr-charles-malik.jpg){height="220"}
+
+![William Hodgson (Australia)](../images/udhr-william-hodgson.jpg){height="220"}
+
+![Hernán Santa Cruz (Chile)](../images/udhr-hernan-santa-cruz.jpg){height="220"}
+
+![René Cassin (France)](../images/udhr-rene-cassin.jpg){height="220"}
+
+![Alexandre Bogomolov (USSR)](../images/udhr-alexandre-bogomolov.jpg){height="220"}
+
+![Charles Dukes (United Kingdom)](../images/udhr-charles-dukes.jpg){height="220"}
+
+![John P. Humphrey (Canada, UN Secretariat)](../images/udhr-john-p-humphrey.jpg){height="220"}
+:::
+
 
 
 
@@ -198,6 +250,17 @@ To right: Eleanor Roosevelt, Chair of the UN Human Rights Commission
 :::
 
 
+:::{.notes}
+Notes
+
+- Ask students which rights look more or less familiar.
+
+- Certain rights stemming from the classical liberal thought sound very close to ideas we find in the Declaration of Independence and the US Constitution. Many of these rights focus on freedoms and protections for individuals, often against state abuses of power.
+
+- Other rights focus on freedoms to participate or equal access. Some of these are more community-oriented rights. 
+
+:::
+
 
 
 ## Historical Overview
@@ -213,6 +276,18 @@ Human Rights Treaties and Covenants
 - This means ensuring that domestic political institutions and laws align with international human rights law
 
 - This is where the rubber meets the road
+
+:::{.notes}
+Notes
+
+- The declaration is an aspirational wish list. 
+
+- Treaties are where we see states agreeing to bind themselves to respecting particular rights.
+
+- They're also where states agree to which exactly constitutes respect for a particular right and/or what constitutes a violation. The details for particular rights move from more abstract concepts to more concrete legal vehicles/mechanisms here. 
+:::
+
+
 
 
 
@@ -254,6 +329,22 @@ agreements <- tibble(`Category` = c("International Bill of Human Rights", "Preve
 
 
 ```
+
+
+:::{.notes}
+Notes
+
+- The US' ratification is highly uneven.
+
+- Critics argue that the lack of ratification hurts the US' moral leadership and its ability to support the cause of human rights in the international sphere. 
+
+- Opponents often object for reasons similar to their opposition to multilateralism more broadly. They fear that the US will undermine its sovereignty and freedom of action.
+
+- Some also object to treaties that will conflict with Jim Crow institutions in the South. 
+
+- [Other research](https://doi.org/10.1080/14754835.2023.2267578) shows that the extent of the treaty demands and provisions can decrease the probability of ratification. More complex treaties present more opportunities for objections to be raised from various actors.
+
+:::
 
 
 
@@ -332,15 +423,46 @@ Bricker Amendment
 ::::
 
 
+:::{.notes}
+Notes
+
+- The Bricker Amendment was actually a series of amendments offered repeatedly over time. Usually backed by skeptics of international engagement and multilateral cooperation.
+
+- Sought to restrict the ability of presidents to negotiate treaties that would upend domestic racial discrimination and segregation. Specifically took aim at human rights treaties.
+
+-  Quotation: 'In pressing his amendment, Senator Bricker
+declared: "My purpose in offering this resolution is to bury the so-called Covenant on Human Rights so deep that no one holding high public office will ever dare to attempt its resurrection." From the [American Journal of International Law](https://doi.org/10.2307/2204206)
+
+:::
 
 
 
-## {.blank-slide}
 
-![](../../../../Projects/Republican opposition to multilateralism/Figures/figure-bricker-votes.png){width=1000px height=600px fig-align=center}
+## Institutionalizing Human Rights
+
+Human Rights at a crossroads
+
+- The 1970s prove to be a turning point for human rights in US foreign policy
+
+- Several events play a role in making human rights more central
+
+  - Civil Rights movement
+  - Vietnam War
+  - Growing partisan divisions in US foreign policy
+  - Military coups and rights abuses abroad
 
 
+:::{.notes}
+Notes
 
+- Here we see a reaction to Vietnam and the imperial presidency
+
+- US has ignored rights abuses abroad and supported governments that have proved highly repressive towards their populations. 
+
+- Can the US fight the Soviet Union by using or allowing the use of the very same repressive instruments it claims to oppose in the Soviet Union?
+
+- Congress tries to tie US foreign policy to human rights in recipient countries. 
+:::
 
 
 
@@ -384,6 +506,31 @@ such country.”
 
 
 
+## Institutionalizing Human Rights
+
+Jackson-Vanik Amendment (Section 402 of the Trade Act of 1974)
+
+:::{.small}
+> (a) Actions of nonmarket economy countries making them ineligible for normal trade relations, programs of credits, credit guarantees, or investment guarantees, or commercial agreementsTo assure the continued dedication of the United States to fundamental human rights, and notwithstanding any other provision of law, on or after January 3, 1975, products from any nonmarket economy country shall not be eligible to receive nondiscriminatory treatment (normal trade relations), such country shall not participate in any program of the Government of the United States which extends credits or credit guarantees or investment guarantees, directly or indirectly, and the President of the United States shall not conclude any commercial agreement with any such country, during the period beginning with the date on which the President determines that such country—
+(1) denies its citizens the right or opportunity to emigrate;
+(2) imposes more than a nominal tax on emigration or on the visas or other documents required for emigration, for any purpose or cause whatsoever; or
+(3) imposes more than a nominal tax, levy, fine, fee, or other charge on any citizen as a consequence of the desire of such citizen to emigrate to the country of his choice,
+and ending on the date on which the President determines that such country is no longer in violation of paragraph (1), (2), or (3).
+
+:::
+
+:::{.notes}
+Notes
+
+- Freedom of movement and immigration/emigration became an important issue. 
+
+- The US wanted to allow disillusioned residents of communist countries to leave. It tried to weaponize freedom of foreign movement to harm communist countries. 
+
+- It's a PR boost for the West, and potentially leads to brain drain in communist regimes.
+:::
+
+
+
 
 ## Institutionalizing Human Rights
 
@@ -409,6 +556,14 @@ Rights and Humanitarian Affairs
 ![](../images/james-m-wilson.jpg){width=500px height=700px fig-align=center}
 :::
 ::::
+
+
+:::{.notes}
+Notes
+
+- Creating a position at the assistant secretary level raises the profile and voice of the issue area within every administration. Some administrations may sideline the office holder, but the position's existence is still important.
+
+:::
 
 
 
@@ -447,6 +602,14 @@ Rights
 ::::
 
 
+:::{.notes}
+Notes
+
+- Similar to previous slide
+- Elevating to under secretary level puts human rights at the second/third tier in the State Department. Creatse a prominent position tasked with human rights and sends a signal that this is something the administration will prioritize. 
+
+:::
+
 
 
 
@@ -462,12 +625,12 @@ Rights
 ## Trends in Human Rights
 
 :::::{.small}
-**Torture**: Purposeful inflicting of extreme pain, whether
+> **Torture**: Purposeful inflicting of extreme pain, whether
 mental or physical, by government officials or by
 private individuals at the instigation of government
 officials
 
-**Political Imprisonment**: The incarceration of people by government officials
+> **Political Imprisonment**: The incarceration of people by government officials
 because of: their speech; non-violent opposition to
 government policies or leaders; religious beliefs;
 non-violent religious practices including
@@ -475,24 +638,24 @@ proselytizing; or their membership in a group,
 including an ethnic or racial group
 
 
-**Extrajudicial Killings**: Killings by government officials without due
-process of law. They include murders by private
-groups if instigated by the government. These
-killings may result from the deliberate, illegal, and
-excessive use of lethal force by the police, security
-forces, or other agents of the state whether against
-criminal suspects, detainees, prisoners, or others.
+> **Extrajudicial Killings**: Killings by government officials without due process of law. They include murders by private
+groups if instigated by the government. These killings may result from the deliberate, illegal, and excessive use of lethal force by the police, security forces, or other agents of the state whether against criminal suspects, detainees, prisoners, or others.
 
-**Disappearance**: Cases in which people have disappeared, political
-motivation appears likely, and the victims have not
-been found. Knowledge of the whereabouts of the
-disappeared is, by definition, not public knowledge.
-However, while there is typically no way of knowing
-where victims are, it is typically known by whom
+> **Disappearance**: Cases in which people have disappeared, political motivation appears likely, and the victims have not
+been found. Knowledge of the whereabouts of the disappeared is, by definition, not public knowledge. However, while there is typically no way of knowing where victims are, it is typically known by whom
 they were taken and under what circumstances.
 
 :::::
 
+
+:::{.notes}
+Notes
+
+- Physical Integrity Rights refers to a subset of human rights that mostly focus on threats to the person and use of violence or physical abuse. 
+
+- Not synonymous with all human rights, but a category that we tend to pay special attention to, both in popular culture and in quantitative research. Some of the first studies of human rights adopting a quantitative approach focused on these rights.
+
+:::
 
 
 
@@ -579,7 +742,16 @@ ggplot(hr.score, aes(x = YEAR, y = theta_mean)) +
 ```
 
 
+:::{.notes}
+Notes
 
+- The latent score approach seeks to fill in the gaps by measuring human rights in earlier time periods while also addressing the changing standards of accountability over time. 
+
+- US started the Cold War period with poorer respect for human rights, but improves up through the 1990s.
+
+- The post-9/11 period sees a decline in US human rights performance. Most Western allies do better than the US. Russia and China are the only among this select group who do worse. 
+
+:::
 
 
 
@@ -740,7 +912,7 @@ Responsibility to Protect (R2P):
 
 - Post-conflict reconstruction is really, really complicated
 
-To right: August 2014 protests in Libya after Libyan Parliament voted to request UN intervention, three years after the NATO invervention that toppled the Gaddafi regime.
+To right: August 2014 protests in Libya after Libyan Parliament voted to request UN intervention, three years after the NATO intervention that toppled the Gaddafi regime.
 
 :::
 
@@ -766,6 +938,8 @@ Notes
     3. The international community must be prepared to take collective action in a timely and decisive manner if states are "manifestly failing" to protect its populations.
   
   See [here](https://www.globalr2p.org/what-is-r2p/#:~:text=The%20Responsibility%20to%20Protect%20%E2%80%93%20known,cleansing%20and%20crimes%20against%20humanity.)
+  
+  See Peksen's [paper on military intervention and human rights abuses](https://doi-org.er.lib.k-state.edu/10.1177/1065912911417831).
 
 :::
 
@@ -795,6 +969,7 @@ Notes
 US support for allies can lead to conflict
 
 - Allies don't always behave in a way that aligns with US interests or goals
+
 - Israeli military's targeting of civilian centers in the 2023 Gaza War has caused growing divisions between Israeli and the United States. 
 
 - US provision of cluster munitions to Ukraine are controversial because they can be difficult to control and have been linked with high numbers of civilian casualties. 
@@ -817,7 +992,10 @@ The United States tried to develop submunitions with dud rates under 1 percent. 
 ## Human Rights and Drug Trafficking
 
 ::::{.columns}
+
 :::{.column width=50%}
+
+
 Drug Trafficking
 
 - Trump Administration began using GWOT tactics on alleged drug traffickers
@@ -830,18 +1008,18 @@ Drug Trafficking
   - Freedom of movement
   - Cruel and unusual punishment
 
-To right: Photo of a boat recently struck by US missiles. Photo obtained from the BBC via Defense Secretary Hegseth's X account. 
 :::
 
 :::{.column width=50%}
-![](../images/drone-strikes-boat.png){width=800 heght=600 fig-align=center}
+![Photo of a boat recently struck by US missiles. Photo obtained from the BBC via Defense Secretary Hegseth's X account. 
+](../images/drone-strikes-boat.png){width=800 heght=600 fig-align=center}
 :::
 ::::
 
 :::{.notes}
 Notes
 
-- Throughout the fall of 2025 the Trump Administration launched a series of attacks on boats, mostly operating in the Carribbean off the coast of Venezuela, but some in the Pacific as well. 
+- Throughout the fall of 2025 the Trump Administration launched a series of attacks on boats, mostly operating in the Caribbean off the coast of Venezuela, but some in the Pacific as well. 
 
 - In late November the [Washington Post published an article](https://www.washingtonpost.com/national-security/2025/11/28/hegseth-kill-them-all-survivors-boat-strike/) claiming that the SOCOM commander overseeing the first strikes launched a second strike to kill survivors. This was reportedly to be in line with Defense Secretary Hegseth's command to "kill them all". 
 
@@ -850,6 +1028,8 @@ Notes
 - DOD even has a [Law of War Manual](https://media.defense.gov/2023/Jul/31/2003271432/-1/-1/0/DOD-LAW-OF-WAR-MANUAL-JUNE-2015-UPDATED-JULY%202023.PDF) that forbids this!
 
 - Chapter V Section 4 Paragraph 7: "Prohibition Against Declaring That No Quarter Be Given. It is forbidden to declare that no quarter will be given.145 This means that it is prohibited to order that legitimate offers of surrender will be refused or that detainees, such as unprivileged belligerents, will be summarily executed.146 Moreover, it is also prohibited to conduct hostilities on the basis that there shall be no survivors, or to threaten the adversary with the denial of quarter. This rule is based on both humanitarian and military considerations.148 This rule also applies during non-international armed conflict."
+
+- In the fall of 2026 Representative Thomas Massie (R-KY) introduced articles of impeachment against Secretary Hegseth that, in part, focused on the boat strikes and extrajudicial killings.
 
 :::
 
@@ -983,28 +1163,58 @@ text_asylum_2 <- text_asylum[9] %>% # Select page with table
   grep('\\s', ., value = TRUE) %>% 
   paste(collapse = '\n') %>% 
   read_fwf(fwf_empty(.)) %>% 
-  plyr::rename(c("X1" = "year", "X2" = "ref.arrivals", "X3" = "asylum.grants", "X4" = "totals")) %>% 
+  dplyr::rename(year = X1, ref.arrivals = X2, asylum.grants = X3, totals = X4) |> 
   pivot_longer(cols = c("ref.arrivals", "asylum.grants", "totals")) %>% 
-  mutate(name = factor(name, levels = c("ref.arrivals", "asylum.grants", "totals"), labels = c("Refugee Admissions", "Asylum Grants", "Totals")))
+  mutate(Series = factor(name, levels = c("ref.arrivals", "asylum.grants", "totals"), labels = c("Refugees", "Asylum", "Total")),
+         Year = year,
+         Number = value)
 
-ggplot(data = text_asylum_2 %>% filter(name != "Totals"), aes(x = year, y = value, group = name, fill = name)) +
-  geom_bar(stat = "identity", color = "black", size = .1, alpha = .8) +
+# Refugee ceiling and admissions
+asylum.data <- readxl::read_xlsx(here("../../../Data Files/US Government Files/DHS/2026_0805_ohss_yearbook_asylees_fy2024.xlsx"), sheet = 2, skip = 5) |> 
+  slice(1:35) |> 
+  dplyr::mutate(Year = as.numeric(Year),
+                Number = Total,
+                Series = "Asylum")
+
+# Refugee ceiling and admissions
+refugee.data <- readxl::read_xlsx(here("../../../Data Files/US Government Files/DHS/2025_0812_ohss_yearbook_refugees_fy2024.xlsx"), sheet = 2, skip = 5) |> 
+  slice(1:45) |> 
+  dplyr::mutate(Year = as.numeric(Year),
+                Series = "Refugees")
+
+# Merge data frames
+data.combined <- bind_rows(asylum.data, refugee.data, text_asylum_2) |> 
+  dplyr::group_by(Series, Year) |> 
+  dplyr::summarise(Number = max(Number)) |> 
+  dplyr::filter(Series != "Total")
+
+ggplot(data = data.combined |>  filter(Year >= 1980), 
+       aes(x = Year, y = Number, group = Series, fill = Series)) +
+  geom_bar(stat = "identity", color = "black", linewidth = .1, alpha = .8) +
   theme_flynn(base_family = "oswald", base_size = 11) +
-  scale_x_continuous(breaks = seq(1980, 2015, 5), limits = c(1980, 2017)) +
+  scale_x_continuous(breaks = seq(1980, 2025, 5), limits = c(1980, 2025)) +
   scale_y_continuous(labels = comma_format()) +
   scale_fill_brewer(palette = "Set1") +
   labs(x = "Year",
        y = "Count",
-       title = "Refugee admissions and asylum grants, 1980-2017",
+       title = "Refugee admissions and asylum grants, 1980-2024",
        fill = "Category",
        caption = "Data obtained from State Department report to Congress: \"Proposed refugee admissions for fiscal year 2019\"\nhttps://www.state.gov/documents/organization/286401.pdf")
+
+
 
 
 
 ```
 
 
+:::{.notes}
 
+Notes
+
+- We can see that Asylum and Refugee numbers vary over time, but there are some distinct drops after September 11 and during the first Trump Administration. 
+
+:::
 
 
 
@@ -1073,7 +1283,7 @@ ggplot(data = refugee.combined, aes(x = reorder(country, -count), y = count)) +
 
 - This is the border between the US and Mexico
 
-- Trump campaigned in 2015-2016 on cutting down on migration from Mexico and central America, claiming broad patterns of violence and crime for which there's little evidence
+- Trump campaigned in 2015-2016 on cutting down on migration from Mexico and Central America, claiming broad patterns of violence and crime for which there's little evidence
 
 - Escalated existing deterrence strategies employed by previous administrations to reduce migration
 
@@ -1084,6 +1294,68 @@ ggplot(data = refugee.combined, aes(x = reorder(country, -count), y = count)) +
 
 
 
+
+
+
+
+
+
+## {.blank-slide}
+
+```{r overall apprehensions}
+#| fig-align: center
+#| out-width: 80% 
+
+
+# Overall apprehensions
+text_apprehensions <- pdf_text(here("../../../Data Files/US Government Files/customs-border-patrol/bp-total-apps-fy1925-fy2018.pdf"))
+
+df.apprehensions <- text_apprehensions %>% 
+  read_lines(skip = 5, skip_empty_rows = TRUE)  %>% 
+  grep('\\s', ., value = TRUE) %>% 
+  paste(collapse = '\n') %>% 
+  read_fwf(fwf_empty(.)) %>% 
+  subset(select = c(X1, X2)) %>% 
+  plyr::rename(c("X1" = "Year", "X2" = "Count")) -> df.apprehensions.1 
+  
+df.apprehensions <- text_apprehensions %>% 
+  read_lines(skip = 5, skip_empty_rows = TRUE)  %>% 
+  grep('\\s', ., value = TRUE) %>% 
+  paste(collapse = '\n') %>% 
+  read_fwf(fwf_empty(.)) %>% 
+  subset(select = c(X3, X4)) %>% 
+  plyr::rename(c("X3" = "Year", "X4" = "Count")) -> df.apprehensions.2
+
+ df.apprehensions.com <- rbind(df.apprehensions.1, df.apprehensions.2)
+ 
+# total illegal apprehensions by year 
+ggplot(data = df.apprehensions.com, aes(x = Year, y = Count)) +
+  geom_area(fill = "dodgerblue1", color = "black", size = .1, alpha = .8) +
+  theme_flynn(base_family = "oswald", base_size = 11) +
+  scale_x_continuous(breaks = seq(1925, 2019, 10)) +
+  scale_y_continuous(breaks = seq(0, 1750000, 250000), label = comma_format()) +
+  labs(x = "Year",
+       y = "Count",
+       title = "Total apprehensions by year, 1925-2018",
+       caption = "Data obtained from US Customs and Border Protection\nhttps://www.cbp.gov/sites/default/files/assets/documents/2019-Mar/bp-total-apps-fy1925-fy2018.pdf")
+
+
+
+```
+
+
+
+
+:::{.notes}
+Notes
+
+- Overall apprehension data go back a long ways to the 1920s.
+
+- We can see that there's not much going on until the post 1945 period. This corresponds to "Operation Wetback". The US embraced the bracero program to fill labor shortages during WWII. Southwestern Agriculture depended on Mexican labor, and immigration was largely unregulated. Lots of people came in, worked, and went home.
+
+- When soldiers started to come home and re-enter the workforce after WWII policymakers decided to crack down on immigration. 
+
+:::
 
 
 
@@ -1194,77 +1466,42 @@ ggplot(data = ill.mon.df, aes(x = date, y = value, group = Location, fill = Loca
 
 ## {.blank-slide}
 
-```{r overall apprehensions}
-#| fig-align: center
-#| out-width: 80% 
-
-
-# Overall apprehensions
-text_apprehensions <- pdf_text(here("../../../Data Files/US Government Files/customs-border-patrol/bp-total-apps-fy1925-fy2018.pdf"))
-
-df.apprehensions <- text_apprehensions %>% 
-  read_lines(skip = 5, skip_empty_rows = TRUE)  %>% 
-  grep('\\s', ., value = TRUE) %>% 
-  paste(collapse = '\n') %>% 
-  read_fwf(fwf_empty(.)) %>% 
-  subset(select = c(X1, X2)) %>% 
-  plyr::rename(c("X1" = "Year", "X2" = "Count")) -> df.apprehensions.1 
-  
-df.apprehensions <- text_apprehensions %>% 
-  read_lines(skip = 5, skip_empty_rows = TRUE)  %>% 
-  grep('\\s', ., value = TRUE) %>% 
-  paste(collapse = '\n') %>% 
-  read_fwf(fwf_empty(.)) %>% 
-  subset(select = c(X3, X4)) %>% 
-  plyr::rename(c("X3" = "Year", "X4" = "Count")) -> df.apprehensions.2
-
- df.apprehensions.com <- rbind(df.apprehensions.1, df.apprehensions.2)
- 
-# total illegal apprehensions by year 
-ggplot(data = df.apprehensions.com, aes(x = Year, y = Count)) +
-  geom_area(fill = "dodgerblue1", color = "black", size = .1, alpha = .8) +
-  theme_flynn(base_family = "oswald", base_size = 11) +
-  scale_x_continuous(breaks = seq(1925, 2019, 10)) +
-  scale_y_continuous(breaks = seq(0, 1750000, 250000), label = comma_format()) +
-  labs(x = "Year",
-       y = "Count",
-       title = "Total apprehensions by year, 1925-2018",
-       caption = "Data obtained from US Customs and Border Protection\nhttps://www.cbp.gov/sites/default/files/assets/documents/2019-Mar/bp-total-apps-fy1925-fy2018.pdf")
-
-
-
-```
-
-
-
-
-
-## {.blank-slide}
-
 ```{r immigration case backlog}
 #| fig-align: center
 #| out-width: 80% 
 
 
-imm.backlog <- readxl::read_xlsx(here("../../../Data Files/syracuse-tracfed/immigration-case-backlog.xlsx"), skip = 381) %>% 
-  plyr::rename(c("All Nationalities" = "country", "855807" = "cases"))
+imm.backlog <- readxl::read_xlsx(here("../../../Data Files/syracuse-tracfed/immigration-case-backlog-2025.xlsx"), sheet = 2)
 
-ggplot(data = subset(imm.backlog, cases>=2000), aes(x = reorder(country, cases), y = cases)) +
+ggplot(data = imm.backlog |> filter(cases>3000), aes(x = reorder(country, cases), y = cases)) +
   geom_bar(stat = "identity", fill = "dodgerblue1", color = "black", size = .1, alpha = .8) +
   coord_flip() +
   theme_flynn(base_family = "oswald", base_size = 11) +
-  scale_y_continuous(breaks = seq(0, 200000, 25000), limits = c(0,200000), label = comma_format(), expand = c(0, 1)) +
+  scale_y_continuous(breaks = seq(0, 300000, 25000), limits = c(0,310000), label = comma_format(), expand = c(0, 1)) +
   labs(x = "",
        y = "Count",
-       title = "Immigration case backlog by country of origin, FY2019",
-       caption = "Only countries with backlogs exceeding 2,000 shown.\nhttps://tracfed.syr.edu/index/index.php?layer=admin&ds=immigration")
+       title = "Immigration case backlog by country of origin, FY2023",
+       caption = "Only countries with backlogs exceeding 3,000 shown.\nhttps://tracfed.syr.edu/index/index.php?layer=admin&ds=immigration")
 
 
 
 ```
 
 
+:::{.notes}
+Notes
 
+- Illegal entry, apart from any other possible criminal offenses, is a misdemeanor (barring other extenuating circumstances).
+
+- Unlawful presence---being in the US without legal status, like overstaying a visa or dropping out of college---is a civil violation, not a criminal offense. 
+
+- "Criminal Alien" is not a legal term and being in the US illegally is not automatically, on its own, a criminal act or offense.
+
+- Anti-immigrant activists seek to use criminal penalties and imprisonment more broadly than is typically warranted based on the nature of the violation alone. [See ACLU Immigrants' Rights Page](https://www.aclu.org/sites/default/files/field_document/FINAL_criminalizing_undocumented_immigrants_issue_brief_PUBLIC_VERSION.pdf)
+
+- Immigration enforcement typically occurs through civil courts, not criminal courts.
+
+:::
 
 
 
@@ -1277,22 +1514,28 @@ ggplot(data = subset(imm.backlog, cases>=2000), aes(x = reorder(country, cases),
 
 
 # Imigration court case delay
-imm.delay <- readxl::read_xlsx(here("../../../Data Files/syracuse-tracfed/immigration-case-backlog-20201111.xlsx"))
-colnames(imm.delay)[1] <- "location"
-colnames(imm.delay)[2] <- "delay"
+imm.delay <- readxl::read_xlsx(here("../../../Data Files/syracuse-tracfed/immigration-case-backlog-2025.xlsx"))
 
-la.value <- imm.delay$delay[imm.delay$location == "Los Angeles, California"]
 
-ggplot(data = imm.delay, aes(x = as.numeric(delay))) +
-  geom_histogram(fill = "dodgerblue1", binwidth = 30 , color = "black", size = .1, alpha = .8) +
-  annotate("segment", x = as.numeric(la.value), xend = as.numeric(la.value), y = 18, yend = 7, colour = "red", size=1.5, alpha = 1.0, arrow=arrow(length = unit(0.25, "cm"), type = "closed")) +  
-  annotate("text", x = as.numeric(la.value), y = 21, hjust = 0, size = 5, label = paste("Court location:\nLos Angeles, CA\nDelay: ", la.value, " Days")) +
+san.diego <- imm.delay$avg_days[grepl(".*San Diego: Federal.*", imm.delay$hearing_location) == TRUE]
+
+south.dakota <- imm.delay$avg_days[grepl(".*South Dakota.*", imm.delay$hearing_location) == TRUE]
+
+
+ggplot(data = imm.delay, aes(x = as.numeric(avg_days))) +
+  geom_histogram(fill = "dodgerblue1", binwidth = 30 , color = "black", linewidth = .1, alpha = .8) +
+  annotate("segment", x = as.numeric(san.diego), xend = as.numeric(san.diego), y = 18, yend = 7, colour = "red", linewidth=1.5, alpha = 1.0, arrow=arrow(length = unit(0.25, "cm"), type = "closed")) +  
+  annotate("text", x = as.numeric(san.diego)-2000, y = 21, hjust = 0, size = 4, label = paste("Court location:\nSan Diego Federal Building, CA\nDelay: ", as.numeric(san.diego), " Days")) +
+  
+  annotate("segment", x = as.numeric(south.dakota), xend = as.numeric(south.dakota), y = 18, yend = 7, colour = "red", linewidth=1.5, alpha = 1.0, arrow=arrow(length = unit(0.25, "cm"), type = "closed")) +  
+  annotate("text", x = as.numeric(south.dakota), y = 21, hjust = 0, size = 4, label = paste("Court location:\nSouth Dakota\nDelay: ", as.numeric(san.diego), " Days")) +
+  
   theme_flynn(base_family = "oswald", base_size = 11) +
-  scale_x_continuous(breaks = seq(0, 8000, 1000)) +
+  scale_x_continuous(breaks = seq(0, 10000, 1000)) +
   scale_y_continuous() +
   labs(x = "Days",
        y = "Count",
-       title = "Immigration case hearing average length of wait by court location, FY2020",
+       title = "Immigration case hearing average length of wait by court location, FY2023",
        caption = "Data obtained from: https://tracfed.syr.edu/index/index.php?layer=admin&ds=immigration")
 
 
@@ -1323,13 +1566,15 @@ Mass Deportations
 :::{.notes}
 Notes
 
-- Federal enforcement has been sweeping, often targeting everyone from alleged gang members to day laborers, to white collar workers.
+- Federal enforcement has been sweeping, often targeting everyone from alleged gang members to day laborers, to white collar workers. In many cases the Administration accused individuals of extreme criminal offenses without any proof and deported them to facilities like CECOT without any sort of due process. 
 
 - Spring of 2025 Trump Administration began sending people it claimed to be violent gang members to El Salvador's Terrorism Confinement Center (CECOT). Capacity to hold approximatey 40,000 inmates. No recreation, no visitation, no education, etc., are allowed. 
 
 - Trump invoked the Alien Enemies Act, only invoked three times in the country's history, as the basis for deporting people they argued were dangerous gang-affiliated individuals. 
 
-- Trump also agreed to pay El Salvador's government \$6 million USD to house deportees from the United States. 
+- Trump also agreed to pay El Salvador's government \$6 million USD to house deportees from the United States.
+
+- Against this backdrop the Trump Administration repeatedly claimed that it had no authority to order the release of individuals like Kilmar Abrego Garcia, claiming that it was up to the Salvadoran government to order the release of these people. This despite the fact that they were arrested and deported and ordered imprisoned by the Trump Administration in the first place. 
 
 - Deported individuals were often arrested and quickly transported out of the country without hearings or trials. No opportunity to establish the veracity of the claims that they were citizens or legally present.
 
@@ -1421,7 +1666,7 @@ Fallout
 
 - More than 550 children were expelled into Mexico in this way
 
-- Biden administration has worked to reunite children separated from families, but Justice Department has continued to litigate against recognizing rights of separated families to sue and argued that federal government under Trump administration had broad discretion to enforce immigration.
+- Biden administration worked to reunite children separated from families, but Justice Department has continued to litigate against recognizing rights of separated families to sue and argued that federal government under Trump administration had broad discretion to enforce immigration.
 
 :::
 

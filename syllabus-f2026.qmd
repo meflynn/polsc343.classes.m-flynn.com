@@ -501,18 +501,18 @@ This exam will cover material on the actors and institutions material from weeks
 
 - Introduce crisis simulation
 - Provide overview of the crisis scenario
-- Students present initial positions to the President
+- Get into student groups and discuss your potential recommendations and thoughts
 
 ### Wednesday, December 2
 
-- Review proposals
-- Clarify obstacles, risks, benefits, opportunities, threats, etc.
-- Evaluate positions
+- Present the initial proposals to the president
+- Engage in initial round of question and answer
+- Evaluate the innitial positions/recommendations, clarify obstacles, risks, benefits, opportunities, threats, etc.
 
 ### Friday, December 4
 
-- Narrow the options
-- Provide time for groups to discuss changes with one another
+- Individual group/agency meetings
+- Provide time for groups to discuss proposals and any changes with one another
 
 ```{=html}
 <!---
@@ -535,15 +535,13 @@ This exam will cover material on the actors and institutions material from weeks
 
 ### Monday, December 8
 
-- Introduce crisis simulation
-- Provide overview of the crisis scenario
-- Students present initial positions to the President
+- Submit revised recommendations to the president
+- Engage in further question and answer as needed
 
 ### Wednesday, December 10
 
-- Review proposals
-- Clarify obstacles, risks, benefits, opportunities, threats, etc.
-- Evaluate positions
+- President issues directive
+- Agency leaders can ask clarifying questions regarding implementation
 
 ### Friday, December 12
 
