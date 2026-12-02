@@ -30,7 +30,7 @@ This page contains lectures delivered throughout the semester. You can click on 
 
 11. [Security Cooperation](lectures/security-cooperation.html)
 
-12. [Trade and Investment](lectures/trade-investment.html)
+12. [Trade and Investment](lectures/trade-investment-money.html)
 
 13. [Foreign Aid](lectures/foreign-aid.html)
 
